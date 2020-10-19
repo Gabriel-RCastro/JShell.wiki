@@ -12,7 +12,7 @@
 
 - #3.2 **relogio**: exibe a data e a hora atual do sistema. Implementar esta ação no método exibirRelogio();
 
--#3.3 **la**: lista os nomes de todos os arquivos e diretórios do atual diretório de trabalho, um em cada linha. Implementar esta ação no método escreverListaArquivos().
+- #3.3 **la**: lista os nomes de todos os arquivos e diretórios do atual diretório de trabalho, um em cada linha. Implementar esta ação no método escreverListaArquivos().
 
 - #3.4 **cd**: cria um novo diretório com nome definido pelo primeiro argumento em ComandoPrompt::getArgumentos. Este diretório é colocado no diretório atual de trabalho. Implementar esta ação no método criarNovoDiretorio;
 
