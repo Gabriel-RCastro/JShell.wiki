@@ -22,14 +22,14 @@ R3 - O método executarComando() recebe o comando lido e seus parâmetros para r
 
 R4 - O JShell deve ser capaz de executar comandos de terceiros, ou seja, outros programas instalados no computador. Essa funcionalidade é cumprida pelo método executarPrograma(), que é chamada por executarComando() caso o comando não seja nenhum dos pré-definidos pelo requisito 3. Para ficar mais claro, siga a sequência:
 
-- R4.1 executarComando() recebe o comando e argumentos digitados pelo usuário;
+- executarComando() recebe o comando e argumentos digitados pelo usuário;
 
-- R4.2 executarComando() verifica se o comando digitado se refere a alguma das funcionalidades embutidas no shell, implementadas no requisito 3;
+- executarComando() verifica se o comando digitado se refere a alguma das funcionalidades embutidas no shell, implementadas no requisito 3;
 
-- R4.3 Se comando não for nenhum dos embutidos, executarComando() repassa o comando e argumentos para executarPrograma();
+- Se comando não for nenhum dos embutidos, executarComando() repassa o comando e argumentos para executarPrograma();
 
-- R4.4 executarPrograma() obtém uma lista com todos os arquivos do diretório de trabalho atual e verifica se algum deles tem o mesmo nome do comando. Se não houver, o shell indica que o comando ou programa não existe e abre o prompt para o usuário;
+- executarPrograma() obtém uma lista com todos os arquivos do diretório de trabalho atual e verifica se algum deles tem o mesmo nome do comando. Se não houver, o shell indica que o comando ou programa não existe e abre o prompt para o usuário;
 
-- R4.5  Se houver um arquivo com o mesmo nome de comando, executarPrograma verifica se esse arquivo tem permissão de execução. Se não houver, o terminal indica que o arquivo não tem permissão para execução. Se o arquivo tiver permissão, executarPrograma() cria um novo processo, que inicia execução enquanto o processo do shell espera por seu término para prosseguir para o próximo comando.
+- Se houver um arquivo com o mesmo nome de comando, executarPrograma verifica se esse arquivo tem permissão de execução. Se não houver, o terminal indica que o arquivo não tem permissão para execução. Se o arquivo tiver permissão, executarPrograma() cria um novo processo, que inicia execução enquanto o processo do shell espera por seu término para prosseguir para o próximo comando.
 
-- R4.6 Quando o processo lançado se encerrar, o shell volta ao prompt, lançando uma mensagem indicando erro na execução do processo filho caso seu valor de retorno seja diferente de 0.
+- Quando o processo lançado se encerrar, o shell volta ao prompt, lançando uma mensagem indicando erro na execução do processo filho caso seu valor de retorno seja diferente de 0.
