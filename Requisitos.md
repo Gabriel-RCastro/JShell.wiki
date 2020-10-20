@@ -1,6 +1,4 @@
----
 ## Requisitos
----
 
 R1 - Implementar o método exibirPrompt(), que escreve o prompt de linha de comando do shell, que indica qual o usuário está utilizando e qual o diretório de trabalho atual. O prompt do shell é da forma **“login#UID:workdir>”**. Como exemplo, se tivermos um usuário cujo UID é 1337, nome de login é “alunos2012”, e o diretório atual de trabalho do processo do shell é “/home/shared/”, o prompt será da seguinte forma: alunos2012#1337:/home/shared/%
 
@@ -33,3 +31,39 @@ R4 - O JShell deve ser capaz de executar comandos de terceiros, ou seja, outros 
 - Se houver um arquivo com o mesmo nome de comando, executarPrograma verifica se esse arquivo tem permissão de execução. Se não houver, o terminal indica que o arquivo não tem permissão para execução. Se o arquivo tiver permissão, executarPrograma() cria um novo processo, que inicia execução enquanto o processo do shell espera por seu término para prosseguir para o próximo comando.
 
 - Quando o processo lançado se encerrar, o shell volta ao prompt, lançando uma mensagem indicando erro na execução do processo filho caso seu valor de retorno seja diferente de 0.
+
+R5 - Criar e executar os arquivos **mesg_do_dia** e **falha_arbitraria**.
+
+###### Ambos programas são escritos em linguagem C.
+
+O código de mesg_do_dia.c é:
+```
+#include <stdio.h>
+
+int main() {
+    printf("The only way around is through.\n");
+    return 0;
+}
+```
+
+O código de falha_arbitraria.c é:
+```
+#include <stdio.h>
+
+int main() {
+    printf("Invalid arguments. Please, RTFM.\n");
+    return 1;
+}
+```
+
+Para compilar ambos, é necessário ter instalado no computador um compilador **C** (gcc ou clang, como sugestão) e executar os comandos:
+
+```gcc -o mesg_do_dia mesg_do_dia.c```
+```gcc -o falha_arbitraria falha_arbitraria.c```
+
+ou
+
+```clang -o mesg_do_dia mesg_do_dia.c```
+```clang -o falha_arbitraria falha_arbitraria.c```
+
+---
